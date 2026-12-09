@@ -37,6 +37,12 @@ app.set("view engine", "ejs");
 app.use(express.static(path.join(__dirname, "public")));
 
 // root
+
+
+app.get("/", function (req, res) {
+  res.send("");
+});
+  
 app.get("/", function (request, response) {
   response.render("index", { authenticated: true });
 });
