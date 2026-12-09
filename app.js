@@ -40,10 +40,10 @@ app.use(express.static(path.join(__dirname, "public")));
 
 
 app.get("/", function (req, res) {
-  res.send("");
+  res.send("nothing in here");
 });
   
-app.get("/", function (request, response) {
+app.get("/temp", function (request, response) {
   response.render("index", { authenticated: true });
 });
 
